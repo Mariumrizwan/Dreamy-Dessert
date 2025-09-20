@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+
+.head{
+    font-family: "Dancing Script", serif;
+    font-optical-sizing: auto;
+    font-size: 36px;
+    font-weight: bolder;
+    margin-right: 35px;
+}
+.heading h2{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 35px;
+}
+.footer{
+    height: 12vh;
+    background-color:rgb(112, 70, 70) ;
+}
+.footer h1 {
+    color: white;
+   font-family: 'Times New Roman', Times, serif;
+    font-size: 33px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 15px;
+}
+
+.cakes img{
+    height: 75vh;
+    width: 1140px;
+}
+.cake-head h1 {
+    color:rgb(112, 70, 70);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 50px;
+    margin: 20px auto;
+    font-weight: bolder;
+    text-align: center;
+}
+
+#head{
+    font-family: 'Times New Roman', Times, serif;
+    color:rgb(112, 70, 70);
+    font-size: 35px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+#aboutus{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 50px;
+    font-weight: bolder;
+}
